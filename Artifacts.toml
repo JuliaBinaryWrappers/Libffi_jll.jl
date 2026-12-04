@@ -1,160 +1,160 @@
 [[Libffi]]
 arch = "aarch64"
-git-tree-sha1 = "29fce773da4d5686dedebcea95f0205b89cbbd2b"
+git-tree-sha1 = "afc17b09a1a8e8539c6e4d22a83bf6d29edb78da"
 os = "macos"
 
     [[Libffi.download]]
-    sha256 = "09471e064504a49872244558011b93e99f8ce43c62948efdd6f6f406d8937097"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.aarch64-apple-darwin.tar.gz"
+    sha256 = "9476eec94cd7fe5b5ee14a5038e266c11c60d282b343361548bb92ddec169944"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.aarch64-apple-darwin.tar.gz"
 [[Libffi]]
 arch = "aarch64"
-git-tree-sha1 = "c976a8317129d04cdb1fe5bac26a335a3c1d38f6"
+git-tree-sha1 = "645d1fb6e381e4e97322f46b42e1b0a3d069b4bd"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "10a43c0c5f4a1dd7d32944f01b469829efec3109fe9adc0298d48b8b3b1b4a11"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "074eacfbc1bf3da7de1dab3a59234c0278d17f526a5084ff2c48e84fbf466234"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.aarch64-linux-gnu.tar.gz"
 [[Libffi]]
 arch = "aarch64"
-git-tree-sha1 = "38b8704e474201776bb3dac11ef9504f5aeaf4e9"
+git-tree-sha1 = "ee6e19cdb7dc4bd2b421291189268884a0b199c1"
 libc = "musl"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "41438f66e829a70ff38cb2ec4f1f619560a0296c90d992f387a463838725290e"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.aarch64-linux-musl.tar.gz"
+    sha256 = "462b13462401c0f8d9c623dc5452f110c12febd61aa12a9fa07e88f9a361c7e3"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.aarch64-linux-musl.tar.gz"
 [[Libffi]]
 arch = "aarch64"
-git-tree-sha1 = "ed2d70fffaed54fa418abd2034a93fd3242570b0"
+git-tree-sha1 = "09f0fa098cca7901e2e9a9126ac3f1e7397ecf33"
 os = "freebsd"
 
     [[Libffi.download]]
-    sha256 = "1d86b55fac72d558d3192b915e284c0310bac401c6fbdb2bf2f1db8c773ce789"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "22984e85cf3628acd289d51e8470d51d37e20aa20a24a6afe63d57c41a0ff84b"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.aarch64-unknown-freebsd.tar.gz"
 [[Libffi]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "508402ba35ab41af24e36e9a20e236fefcdb9a3f"
+git-tree-sha1 = "b37fa145865f4251d6786c6d0bee95010c1985d0"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "ff6d1e98a5d4d5cbb19155c1265d571009bd18d32f33c63a26e5fcc62ae86593"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "868d1e29e49ffd73b0192e850db6abd833a25be51ce73d06513d004db90b4cc9"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.armv6l-linux-gnueabihf.tar.gz"
 [[Libffi]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "40a9ecf488a5dab1bb197a47f28046bfd42979c2"
+git-tree-sha1 = "b6608bce0118f991cdcd67e4c78641940b939f5e"
 libc = "musl"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "dbb69ad625c7715d838fa0070b3d00232102d06718b04c1208d171750d3e865d"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "68c5c4aa65a8f192ec5d54f15c16a1a0b1db97db99c235e19dfe4ad04a0d02d2"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.armv6l-linux-musleabihf.tar.gz"
 [[Libffi]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "9e3e344a2493dad4029449324447591d7e6359f1"
+git-tree-sha1 = "6ea0396f8e47cff39021429f61772728f64a50f2"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "9dcdd70fbe5b96a28923438d3aadbc2d6e05804037af798b934b8b5c2d24534a"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "ea818d7778a06eda45571a06124a277f34e31ba1eb62f21787f188c143e76a96"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.armv7l-linux-gnueabihf.tar.gz"
 [[Libffi]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "634a1a05fe8e0c635c6d01ae0cd369e61d1ad38e"
+git-tree-sha1 = "e098f86594bc1f2358690f00ac90aa97b7bb33f7"
 libc = "musl"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "eab761e0a27d1524b50e91d7c730ca09fc34feb7b7314ba19bb08e0f871bdc92"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ae6dff8b372731033765ae4b60aa5ec2b23df04ea10baf029358364984c1beaf"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.armv7l-linux-musleabihf.tar.gz"
 [[Libffi]]
 arch = "i686"
-git-tree-sha1 = "dd37cc663968146c25688e4a04f6be5da9695bb1"
+git-tree-sha1 = "2b484a423f7822eb285a61ac3c98e5812700c3d5"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "a44bc7744317b961e49ebba9c4e6d7d3e56f9bb2c0a3510f2bae8be82da3129c"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.i686-linux-gnu.tar.gz"
+    sha256 = "d7b8de4d2cff2e26427866ff9cf8fa8f4863e7f7d598e674aed5b647f2dc1054"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.i686-linux-gnu.tar.gz"
 [[Libffi]]
 arch = "i686"
-git-tree-sha1 = "89ad9cd99f6d38854f37c31fff5998c3c7bb2795"
+git-tree-sha1 = "feeeeb57a63acebdc8948c1b26c4446d5aee11f9"
 libc = "musl"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "a8d6f68f9cfcc5a29035670fd7266cc978b9b552870df66d4cd946ff59be5772"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.i686-linux-musl.tar.gz"
+    sha256 = "6433d222b099fa5db8e5f32c63c5dcfa34c70e7ca18f08402fe58647cc712d25"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.i686-linux-musl.tar.gz"
 [[Libffi]]
 arch = "i686"
-git-tree-sha1 = "58e7604eb8eca504db7765158d229c735a4b7ecf"
+git-tree-sha1 = "8065f365bbc569ca4b84f0e7afd9c4231efb30eb"
 os = "windows"
 
     [[Libffi.download]]
-    sha256 = "d8d66bbbf8b8b88f7e2d14f87cf56927d44f3a4471ce17b1bd039fb011fa4c49"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.i686-w64-mingw32.tar.gz"
+    sha256 = "f41ba9ce7f0b3a10075a70dcedc5c73c76bc97772fafa5599baa9a9b731145c8"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.i686-w64-mingw32.tar.gz"
 [[Libffi]]
 arch = "powerpc64le"
-git-tree-sha1 = "724ec2774b3145cab8585f8baa470f7c21ae6755"
+git-tree-sha1 = "ce36e31e4744ffbbda30be963ab988d1c24b5b2c"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "54e98906ba84487796943b8b41b2118a626b6390c12b79a86562f470614b799d"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "7a58f4de806569a944afd16cba9bc5a7abbe09dc2797cb92df32531a6a2f78bc"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.powerpc64le-linux-gnu.tar.gz"
 [[Libffi]]
 arch = "riscv64"
-git-tree-sha1 = "04934269f35f8334311e8f094ae71e70ae3b4329"
+git-tree-sha1 = "a9f187f631ac76b4fc18c3dbd0ddb7911328d14e"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "23a393b77061d8236f80e63b812cc245c913c2053b6f2c12db507ffb1596561c"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.riscv64-linux-gnu.tar.gz"
+    sha256 = "9071b24b1c3abc951d45ad246cde1eae7f667c2a31e25ced262bcc2702501eaa"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.riscv64-linux-gnu.tar.gz"
 [[Libffi]]
 arch = "x86_64"
-git-tree-sha1 = "cbbf1fe47352b01b2d0b84e1b1a8bac9c8d62b16"
+git-tree-sha1 = "3db0ce40ed40d8667a9942f644d1a103dc69a44a"
 os = "macos"
 
     [[Libffi.download]]
-    sha256 = "c0561ef32c800861a5458b314c9142a392babd70a38df87af69d32860ac95d49"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.x86_64-apple-darwin.tar.gz"
+    sha256 = "d65d32b4ce601190874580383d9c4acb45bb9c0a28acb5d1ab0b69c1b292cd02"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.x86_64-apple-darwin.tar.gz"
 [[Libffi]]
 arch = "x86_64"
-git-tree-sha1 = "698502566e9cb67c75427551de417316243e6698"
+git-tree-sha1 = "ad216eb2f489595623969c2dc4195c85a622f781"
 libc = "glibc"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "aa03319d586b0cdf6c2ac471d14b0085f2e8c5121a027ae08b120020f4889472"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "af052b9ac845efad60159f2ff6794cda1c504c46d4d51759a4bb5f972d8c76ef"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.x86_64-linux-gnu.tar.gz"
 [[Libffi]]
 arch = "x86_64"
-git-tree-sha1 = "8ea4011bdfbac6d68454dcc57d45635a03bf3640"
+git-tree-sha1 = "068290d2160d6614d93ad659f2c1ceef02fbe5c3"
 libc = "musl"
 os = "linux"
 
     [[Libffi.download]]
-    sha256 = "c114d6a313066d6385e12681f8e1abac37321799e03ee147e935a127ea40e77d"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.x86_64-linux-musl.tar.gz"
+    sha256 = "9ff82363bf4f6dba2e9f4d6c5aeb534af34f16aefc45a7e55d44dc49618c21dc"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.x86_64-linux-musl.tar.gz"
 [[Libffi]]
 arch = "x86_64"
-git-tree-sha1 = "2e31b45dfa65cd3ef10ca1a3b5a897727a04c0d7"
+git-tree-sha1 = "2ad2554f0f73fc5d16d0b1169e4834852cb88024"
 os = "freebsd"
 
     [[Libffi.download]]
-    sha256 = "98bbcdf3211e132ea32bd866d4bd2a4008b0415582fd471787889e7f6609caf4"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "c4112504cec7dccce8a1e4ecb5e71e5d6feaa455536f020a5eb458cf4875fa75"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.x86_64-unknown-freebsd.tar.gz"
 [[Libffi]]
 arch = "x86_64"
-git-tree-sha1 = "78338a2cc963e59a830a6752a8255049c19473e7"
+git-tree-sha1 = "404199ae335bfb68d0084c19d40acf8d16fc1d87"
 os = "windows"
 
     [[Libffi.download]]
-    sha256 = "4b20112495e92a707fec455cbd9c4fb20765d78530e9a8662f324931d9731fbd"
-    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.2+0/Libffi.v3.8.2.x86_64-w64-mingw32.tar.gz"
+    sha256 = "cd21634578cf8d3e0051d72aba15d24111dc0328a06f5d9b99edaa3aede13e67"
+    url = "https://github.com/JuliaBinaryWrappers/Libffi_jll.jl/releases/download/Libffi-v3.8.3+0/Libffi.v3.8.3.x86_64-w64-mingw32.tar.gz"
